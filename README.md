@@ -39,8 +39,6 @@ I work at [Voya Financial](https://www.voya.com/), moving legacy systems to clou
 <img src="https://img.shields.io/badge/React-1F6FEB?style=flat-square&logo=react&logoColor=white" alt="React">
 <img src="https://img.shields.io/badge/Ext_JS-1F6FEB?style=flat-square&logo=sencha&logoColor=white" alt="Ext JS">
 <img src="https://img.shields.io/badge/AG_Grid-1F6FEB?style=flat-square" alt="AG Grid">
-<img src="https://img.shields.io/badge/Form.io-1F6FEB?style=flat-square" alt="Form.io">
-<img src="https://img.shields.io/badge/Formstack-1F6FEB?style=flat-square" alt="Formstack">
 <img src="https://img.shields.io/badge/Swagger-1F6FEB?style=flat-square&logo=swagger&logoColor=white" alt="Swagger">
 
 **Cloud**<br>
@@ -55,6 +53,7 @@ I work at [Voya Financial](https://www.voya.com/), moving legacy systems to clou
 <img src="https://img.shields.io/badge/Kubernetes-1F6FEB?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes">
 <img src="https://img.shields.io/badge/Docker-1F6FEB?style=flat-square&logo=docker&logoColor=white" alt="Docker">
 <img src="https://img.shields.io/badge/Cloudflare-1F6FEB?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare">
+<img src="https://img.shields.io/badge/Redis-1F6FEB?style=flat-square&logo=redis&logoColor=white" alt="Redis">
 
 **DevOps**<br>
 <img src="https://img.shields.io/badge/Git-1F6FEB?style=flat-square&logo=git&logoColor=white" alt="Git">
@@ -69,25 +68,14 @@ I work at [Voya Financial](https://www.voya.com/), moving legacy systems to clou
 <img src="https://img.shields.io/badge/Ansible-1F6FEB?style=flat-square&logo=ansible&logoColor=white" alt="Ansible">
 <img src="https://img.shields.io/badge/GitHub_Copilot-1F6FEB?style=flat-square&logo=githubcopilot&logoColor=white" alt="GitHub Copilot">
 
-**Data and integration**<br>
-<img src="https://img.shields.io/badge/Redis-1F6FEB?style=flat-square&logo=redis&logoColor=white" alt="Redis">
-<img src="https://img.shields.io/badge/BAI_file_format-1F6FEB?style=flat-square" alt="BAI file format">
-<img src="https://img.shields.io/badge/SAS_tokens-1F6FEB?style=flat-square" alt="SAS tokens">
-<img src="https://img.shields.io/badge/IBM_DataPower-1F6FEB?style=flat-square" alt="IBM DataPower">
-<img src="https://img.shields.io/badge/Actian-1F6FEB?style=flat-square" alt="Actian">
-<img src="https://img.shields.io/badge/Adeptia-1F6FEB?style=flat-square" alt="Adeptia">
-
 **Security**<br>
 <img src="https://img.shields.io/badge/CyberArk_Conjur-1F6FEB?style=flat-square" alt="CyberArk Conjur">
 <img src="https://img.shields.io/badge/Snyk-1F6FEB?style=flat-square&logo=snyk&logoColor=white" alt="Snyk">
 <img src="https://img.shields.io/badge/Active_Directory-1F6FEB?style=flat-square" alt="Active Directory">
-<img src="https://img.shields.io/badge/WebSEAL-1F6FEB?style=flat-square" alt="WebSEAL">
 
 **Platforms and operations**<br>
 <img src="https://img.shields.io/badge/Salesforce-1F6FEB?style=flat-square" alt="Salesforce">
 <img src="https://img.shields.io/badge/ServiceNow-1F6FEB?style=flat-square" alt="ServiceNow">
-<img src="https://img.shields.io/badge/FINEOS-1F6FEB?style=flat-square" alt="FINEOS">
-<img src="https://img.shields.io/badge/Foglight-1F6FEB?style=flat-square" alt="Foglight">
 <img src="https://img.shields.io/badge/Disaster_recovery-1F6FEB?style=flat-square" alt="Disaster recovery">
 <img src="https://img.shields.io/badge/Google_Admin-1F6FEB?style=flat-square&logo=google&logoColor=white" alt="Google Admin">
 <img src="https://img.shields.io/badge/ChromeOS-1F6FEB?style=flat-square&logo=googlechrome&logoColor=white" alt="ChromeOS">
