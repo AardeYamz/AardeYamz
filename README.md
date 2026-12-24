@@ -1,11 +1,4 @@
-<table>
-<tr>
-<td valign="middle" align="center">
-
-<a href="https://yannislam.org"><img src="assets/yl-loading.svg" alt="YL logo" width="170"></a>
-
-</td>
-<td valign="top">
+<a href="https://yannislam.org"><img align="left" hspace="24" src="assets/yl-loading.svg" alt="YL logo" width="170"></a>
 
 ## Hi, I'm Yannis
 
@@ -15,9 +8,7 @@ I work at [Voya Financial](https://www.voya.com/), moving legacy systems to clou
 
 [yannislam.org](https://yannislam.org) · [LinkedIn](https://linkedin.com/in/yannis-lam/)
 
-</td>
-</tr>
-</table>
+<br clear="both">
 
 ## Skills
 
@@ -82,6 +73,10 @@ I work at [Voya Financial](https://www.voya.com/), moving legacy systems to clou
 <img src="https://img.shields.io/badge/Arduino-FF7F27?style=flat-square&logo=arduino&logoColor=white" alt="Arduino">
 <img src="https://img.shields.io/badge/Raspberry_Pi-FF7F27?style=flat-square&logo=raspberrypi&logoColor=white" alt="Raspberry Pi">
 
+<table>
+<tr>
+<td valign="top">
+
 ## Sites
 
 | Site | What it is |
@@ -90,6 +85,9 @@ I work at [Voya Financial](https://www.voya.com/), moving legacy systems to clou
 | [resume.yannislam.org](https://resume.yannislam.org) | Resume |
 | [theme.yannislam.org](https://theme.yannislam.org) | Shared theme and logos for my sites |
 | [林恩力.yannislam.org](https://xn--tfr143asrf.yannislam.org) | My Chinese name |
+
+</td>
+<td valign="top">
 
 ## Public repos
 
@@ -101,6 +99,10 @@ I work at [Voya Financial](https://www.voya.com/), moving legacy systems to clou
 | [v3.yannislam.org](https://github.com/AardeYamz/v3.yannislam.org) | My portfolio website |
 | [yl-resume](https://github.com/AardeYamz/yl-resume) | Resume in Markdown, built to PDF with Python |
 | [lam-yan-lik](https://github.com/AardeYamz/lam-yan-lik) | My Chinese name, written stroke by stroke |
+
+</td>
+</tr>
+</table>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AardeYamz/AardeYamz/output/snake-dark.svg">
