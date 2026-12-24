@@ -6,7 +6,9 @@
 
 I work at [Voya Financial](https://www.voya.com/), moving legacy systems to cloud-native platforms. I studied Computer Science (B.S.) and Economics (B.A.) at UMass Amherst.
 
-[yannislam.org](https://yannislam.org) · [LinkedIn](https://linkedin.com/in/yannis-lam/)
+This repo is for my personal projects and hobby contributions.
+
+[yannislam.org](https://yannislam.org) · [LinkedIn](https://linkedin.com/in/yannis-lam/) · [Resume](https://resume.yannislam.org) · [Theme](https://theme.yannislam.org) · [林恩力](https://xn--tfr143asrf.yannislam.org)
 
 <br clear="both">
 
@@ -14,7 +16,7 @@ I work at [Voya Financial](https://www.voya.com/), moving legacy systems to clou
 <tr>
 <td colspan="2">
 
-## Skills
+## Stack
 
 </td>
 </tr>
@@ -28,6 +30,15 @@ I work at [Voya Financial](https://www.voya.com/), moving legacy systems to clou
 <img src="https://img.shields.io/badge/Python-FF7F27?style=flat-square&logo=python&logoColor=white" alt="Python">
 <img src="https://img.shields.io/badge/HTML-FF7F27?style=flat-square&logo=html5&logoColor=white" alt="HTML">
 <img src="https://img.shields.io/badge/CSS-FF7F27?style=flat-square&logo=css&logoColor=white" alt="CSS">
+<img src="https://img.shields.io/badge/Rust-FF7F27?style=flat-square&logo=rust&logoColor=white" alt="Rust">
+<img src="https://img.shields.io/badge/C-FF7F27?style=flat-square&logo=c&logoColor=white" alt="C">
+<img src="https://img.shields.io/badge/C%2B%2B-FF7F27?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
+<img src="https://img.shields.io/badge/SQL-FF7F27?style=flat-square" alt="SQL">
+<img src="https://img.shields.io/badge/PowerShell-FF7F27?style=flat-square" alt="PowerShell">
+<img src="https://img.shields.io/badge/Bash-FF7F27?style=flat-square&logo=gnubash&logoColor=white" alt="Bash">
+<img src="https://img.shields.io/badge/Lua-FF7F27?style=flat-square&logo=lua&logoColor=white" alt="Lua">
+<img src="https://img.shields.io/badge/SCSS-FF7F27?style=flat-square&logo=sass&logoColor=white" alt="SCSS">
+<img src="https://img.shields.io/badge/HCL-FF7F27?style=flat-square&logo=hcl&logoColor=white" alt="HCL">
 
 **Frameworks and libraries**<br>
 <img src="https://img.shields.io/badge/Spring-FF7F27?style=flat-square&logo=spring&logoColor=white" alt="Spring">
@@ -40,6 +51,15 @@ I work at [Voya Financial](https://www.voya.com/), moving legacy systems to clou
 <img src="https://img.shields.io/badge/Ext_JS-FF7F27?style=flat-square&logo=sencha&logoColor=white" alt="Ext JS">
 <img src="https://img.shields.io/badge/AG_Grid-FF7F27?style=flat-square" alt="AG Grid">
 <img src="https://img.shields.io/badge/Swagger-FF7F27?style=flat-square&logo=swagger&logoColor=white" alt="Swagger">
+<img src="https://img.shields.io/badge/Vue-FF7F27?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue">
+<img src="https://img.shields.io/badge/Tauri-FF7F27?style=flat-square&logo=tauri&logoColor=white" alt="Tauri">
+<img src="https://img.shields.io/badge/Node.js-FF7F27?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
+<img src="https://img.shields.io/badge/Express-FF7F27?style=flat-square&logo=express&logoColor=white" alt="Express">
+<img src="https://img.shields.io/badge/Gatsby-FF7F27?style=flat-square&logo=gatsby&logoColor=white" alt="Gatsby">
+<img src="https://img.shields.io/badge/Vite-FF7F27?style=flat-square&logo=vite&logoColor=white" alt="Vite">
+<img src="https://img.shields.io/badge/Three.js-FF7F27?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js">
+<img src="https://img.shields.io/badge/Bootstrap-FF7F27?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap">
+<img src="https://img.shields.io/badge/RxJS-FF7F27?style=flat-square&logo=reactivex&logoColor=white" alt="RxJS">
 
 **Security**<br>
 <img src="https://img.shields.io/badge/CyberArk_Conjur-FF7F27?style=flat-square" alt="CyberArk Conjur">
@@ -71,6 +91,9 @@ I work at [Voya Financial](https://www.voya.com/), moving legacy systems to clou
 <img src="https://img.shields.io/badge/Docker-FF7F27?style=flat-square&logo=docker&logoColor=white" alt="Docker">
 <img src="https://img.shields.io/badge/Cloudflare-FF7F27?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare">
 <img src="https://img.shields.io/badge/Redis-FF7F27?style=flat-square&logo=redis&logoColor=white" alt="Redis">
+<img src="https://img.shields.io/badge/Cloudflare_Workers-FF7F27?style=flat-square&logo=cloudflareworkers&logoColor=white" alt="Cloudflare Workers">
+<img src="https://img.shields.io/badge/Vercel-FF7F27?style=flat-square&logo=vercel&logoColor=white" alt="Vercel">
+<img src="https://img.shields.io/badge/Tailscale-FF7F27?style=flat-square&logo=tailscale&logoColor=white" alt="Tailscale">
 
 **DevOps**<br>
 <img src="https://img.shields.io/badge/Git-FF7F27?style=flat-square&logo=git&logoColor=white" alt="Git">
@@ -84,19 +107,18 @@ I work at [Voya Financial](https://www.voya.com/), moving legacy systems to clou
 <img src="https://img.shields.io/badge/Terraform-FF7F27?style=flat-square&logo=terraform&logoColor=white" alt="Terraform">
 <img src="https://img.shields.io/badge/Ansible-FF7F27?style=flat-square&logo=ansible&logoColor=white" alt="Ansible">
 <img src="https://img.shields.io/badge/GitHub_Copilot-FF7F27?style=flat-square&logo=githubcopilot&logoColor=white" alt="GitHub Copilot">
+<img src="https://img.shields.io/badge/OpenTofu-FF7F27?style=flat-square&logo=opentofu&logoColor=white" alt="OpenTofu">
+<img src="https://img.shields.io/badge/Docker_Compose-FF7F27?style=flat-square&logo=docker&logoColor=white" alt="Docker Compose">
+<img src="https://img.shields.io/badge/Podman-FF7F27?style=flat-square&logo=podman&logoColor=white" alt="Podman">
+<img src="https://img.shields.io/badge/Playwright-FF7F27?style=flat-square" alt="Playwright">
+<img src="https://img.shields.io/badge/Vitest-FF7F27?style=flat-square&logo=vitest&logoColor=white" alt="Vitest">
+<img src="https://img.shields.io/badge/pytest-FF7F27?style=flat-square&logo=pytest&logoColor=white" alt="pytest">
+<img src="https://img.shields.io/badge/Mermaid-FF7F27?style=flat-square&logo=mermaid&logoColor=white" alt="Mermaid">
+<img src="https://img.shields.io/badge/D2-FF7F27?style=flat-square" alt="D2">
 
 </td>
 </tr>
 </table>
-
-## Sites
-
-| Site | What it is |
-|---|---|
-| [yannislam.org](https://yannislam.org) | Portfolio |
-| [resume.yannislam.org](https://resume.yannislam.org) | Resume |
-| [theme.yannislam.org](https://theme.yannislam.org) | Shared theme and logos for my sites |
-| [林恩力.yannislam.org](https://xn--tfr143asrf.yannislam.org) | My Chinese name |
 
 ## Public repos
 
