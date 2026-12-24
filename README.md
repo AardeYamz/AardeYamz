@@ -17,7 +17,7 @@ I work at [Voya Financial](https://www.voya.com/), moving legacy systems to clou
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/react/react-original.svg" alt="React" title="React" width="40" height="40">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/html5/html5-original.svg" alt="HTML" title="HTML" width="40" height="40">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/css3/css3-original.svg" alt="CSS" title="CSS" width="40" height="40">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/githubcopilot/githubcopilot-original.svg" alt="GitHub Copilot" title="GitHub Copilot" width="40" height="40">
+<img src="https://cdn.simpleicons.org/githubcopilot/8957e5" alt="GitHub Copilot" title="GitHub Copilot" width="40" height="40">
 </p>
 
 <picture>
