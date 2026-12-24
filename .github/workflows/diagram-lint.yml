@@ -1,0 +1,16 @@
+name: Diagram lint
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions: {}
+
+jobs:
+  diagram-lint:
+    permissions:
+      contents: read
+    uses: AardeYamz/infra-workflows/.github/workflows/diagram-lint.yml@2758fff932ee5e04f8ac868aec49c601a3d95511 # v1.25.49
+    with:
+      d2: true
