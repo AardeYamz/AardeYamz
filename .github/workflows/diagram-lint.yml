@@ -11,6 +11,6 @@ jobs:
   diagram-lint:
     permissions:
       contents: read
-    uses: AardeYamz/infra-workflows/.github/workflows/diagram-lint.yml@9193fc13d517e9d5c77a806a292e7936d74246f5 # v1.27.11
+    uses: AardeYamz/infra-workflows/.github/workflows/diagram-lint.yml@fc86842690b6520c6f1e8eef5100344c582285b9 # v1.27.12
     with:
       d2: true
